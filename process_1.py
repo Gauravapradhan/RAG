@@ -1,0 +1,43 @@
+import requests
+import os
+import json
+import pandas as pd
+import numpy as np
+from sklearn.metrics.pairwise import cosine_similarity
+import joblib
+
+
+def create_embedding(text_list):
+    r=requests.post("http://localhost:11434/api/embed" ,json={"model":"bge-m3","input":text_list})
+
+    embedding= r.json()["embeddings"]
+    return embedding
+def inference(prompt):
+    r=requests.post("http://localhost:11434/api/generate" ,json={"model":"llama3.2","prompt":prompt,"stream":False})
+    response=r.json()
+    return response
+
+df=joblib.load('embeddings.joblib')
+Incoming_query=input("Ask question:")
+question_embidding=create_embedding(Incoming_query)[0]
+
+
+#find similarity
+similarities=cosine_similarity(np.vstack(df['embedding']),[question_embidding]).flatten()
+print(similarities)
+top_results=5
+max_indx=similarities.argsort()[::-1][0:top_results]
+print(max_indx)
+new_df=df.loc[max_indx]
+prompt=f'''' Here are video chunks containing video title,video number,start time in seconds,end time in seconds,the text at that time:
+{new_df[["title","number","start","end","text"]].to_json()}
+-----------------------------------
+{Incoming_query}
+User asked this question related to the video chunks, you have to answer where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user ask unrelated question, tell him you can only answer question related to the course.
+'''
+# print(new_df[["title","number","text"]])
+response=inference(prompt)["response"]
+print(response)
+with open("response.txt","w") as f:
+    f.write(response)
+

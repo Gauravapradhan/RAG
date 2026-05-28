@@ -1,0 +1,2756 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 0.0,
+            "end": 4.2,
+            "text": " Guys in today's video I will tell you what is ARCs and Quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 4.2,
+            "end": 7.2,
+            "text": " So I have made a project named Intermediate Python"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 7.2,
+            "end": 9.200000000000001,
+            "text": " I will right click on it and make a new file"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 9.200000000000001,
+            "end": 12.0,
+            "text": " I will name it tu2.py"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 12.0,
+            "end": 14.200000000000001,
+            "text": " And as you can see my tu2 is open"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 14.200000000000001,
+            "end": 17.2,
+            "text": " Now I will tell you about ARCs and Quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 17.2,
+            "end": 19.0,
+            "text": " So what I do is I write here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 19.0,
+            "end": 25.0,
+            "text": " **ARCs**"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 25.0,
+            "end": 27.6,
+            "text": " So we have heard a lot about ARCs and Quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 27.6,
+            "end": 31.6,
+            "text": " But do you know that the name of ARCs and Quarks is not important"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 31.6,
+            "end": 36.6,
+            "text": " So instead of ARCs and Quarks you can write **STARVARS** and **QUARS**"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 36.6,
+            "end": 39.6,
+            "text": " Only **STAR** and **DOUBLESTAR** is important"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 39.6,
+            "end": 45.6,
+            "text": " So whether you call it ARCs and Quarks Tutorial or **VARS** and **DOUBLESTAR** Quarks Tutorial"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 45.6,
+            "end": 48.6,
+            "text": " The same thing is going to happen only **STAR** matters"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 48.6,
+            "end": 49.6,
+            "text": " Now what happens is let's come inside it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 49.6,
+            "end": 51.6,
+            "text": " Assume I make a function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 51.6,
+            "end": 52.6,
+            "text": " I name it function1"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 52.6,
+            "end": 58.6,
+            "text": " Assume it is taking the parameter name, age, age, roll number"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 58.6,
+            "end": 61.6,
+            "text": " And what it is doing after naming age and roll number"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 61.6,
+            "end": 62.6,
+            "text": " It is printing"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 62.6,
+            "end": 71.6,
+            "text": " It is saying that the name of the student is name and age is age"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 71.6,
+            "end": 76.6,
+            "text": " And then I write and roll number is roll number"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 76.6,
+            "end": 78.6,
+            "text": " Now what I do is I add a space here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 78.6,
+            "end": 80.6,
+            "text": " I have not added a space here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 80.6,
+            "end": 82.6,
+            "text": " If I run it then obviously nothing will happen"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 82.6,
+            "end": 84.6,
+            "text": " Because I have not called the function yet"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 84.6,
+            "end": 86.6,
+            "text": " So what we do now is as a next step"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 86.6,
+            "end": 87.6,
+            "text": " I zoom out a little"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 87.6,
+            "end": 90.6,
+            "text": " And I come down here and call the function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 90.6,
+            "end": 94.6,
+            "text": " So as I told you it is a good practice to make a main function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 94.6,
+            "end": 97.6,
+            "text": " And it would be good if we make a main function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 97.6,
+            "end": 98.6,
+            "text": " But now I am ignoring all those things"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 98.6,
+            "end": 100.6,
+            "text": " I am simply demonstrating ARCs and Quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 100.6,
+            "end": 102.6,
+            "text": " So I am not making any main function here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 102.6,
+            "end": 104.6,
+            "text": " I am not writing if name equals to equals to main"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 104.6,
+            "end": 107.6,
+            "text": " What I will do here is I will simply call it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 107.6,
+            "end": 111.6,
+            "text": " I will call it Harry 22 and 3455"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 111.6,
+            "end": 113.6,
+            "text": " Now if I run it then you can see"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 113.6,
+            "end": 117.6,
+            "text": " The name of the student is Harry and age is 22 and roll number is 3455"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 117.6,
+            "end": 119.6,
+            "text": " This is printed on my app"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 119.6,
+            "end": 121.6,
+            "text": " Now suppose for some reason I have"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 121.6,
+            "end": 123.6,
+            "text": " Sometimes it is name, age and roll number"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 123.6,
+            "end": 125.6,
+            "text": " And sometimes it is just name and age"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 125.6,
+            "end": 127.6,
+            "text": " Then what I will do"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 127.6,
+            "end": 130.6,
+            "text": " Then I can take these three parameters as per the variable number of arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 130.6,
+            "end": 133.6,
+            "text": " That means I can write here star arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 133.6,
+            "end": 135.6,
+            "text": " And as soon as I write star arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 135.6,
+            "end": 137.6,
+            "text": " I will be able to access name, age and roll number"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 137.6,
+            "end": 142.6,
+            "text": " From arcs 0, arcs 1 and arcs 2"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 142.6,
+            "end": 143.6,
+            "text": " I will show you"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 143.6,
+            "end": 145.6,
+            "text": " If I replace this program with this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 145.6,
+            "end": 147.6,
+            "text": " And then run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 147.6,
+            "end": 149.6,
+            "text": " Then you can see I am getting the same output"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 149.6,
+            "end": 151.6,
+            "text": " Now why did this happen?"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 151.6,
+            "end": 154.6,
+            "text": " What is happening is star arcs is a way to take the variable number of arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 154.6,
+            "end": 157.6,
+            "text": " And it is storing it in arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 157.6,
+            "end": 161.6,
+            "text": " That means it is storing Harry 22 and 3455 in arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 161.6,
+            "end": 164.6,
+            "text": " And after that we are accessing arcs as a list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 164.6,
+            "end": 168.6,
+            "text": " If I write here type of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 168.6,
+            "end": 170.6,
+            "text": " And run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 170.6,
+            "end": 172.6,
+            "text": " I will have to print type of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 172.6,
+            "end": 174.6,
+            "text": " Let's run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 174.6,
+            "end": 176.6,
+            "text": " You can see class tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 176.6,
+            "end": 178.6,
+            "text": " That means it is not a list but a tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 178.6,
+            "end": 180.6,
+            "text": " And after that we can access that tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 180.6,
+            "end": 183.6,
+            "text": " It is making tuple so that I can not change its values"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 183.6,
+            "end": 186.6,
+            "text": " So this is a data type that Python has chosen"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 186.6,
+            "end": 188.6,
+            "text": " Tuple for star arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 188.6,
+            "end": 190.6,
+            "text": " So it looks like a list but it is not a list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 190.6,
+            "end": 191.6,
+            "text": " It is a tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 191.6,
+            "end": 193.6,
+            "text": " So if anyone asks you"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 193.6,
+            "end": 195.6,
+            "text": " What is type?"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 195.6,
+            "end": 197.6,
+            "text": " Type of arcs is tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 197.6,
+            "end": 199.6,
+            "text": " Let's remove this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 199.6,
+            "end": 201.6,
+            "text": " And talk about the topic"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 201.6,
+            "end": 203.6,
+            "text": " So what happens in arcs is that it is stored like a list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 203.6,
+            "end": 205.6,
+            "text": " All the function arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 205.6,
+            "end": 207.6,
+            "text": " So if I am getting only name and age"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 207.6,
+            "end": 209.6,
+            "text": " Then I will print name and age"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 209.6,
+            "end": 211.6,
+            "text": " And if I am getting name age and roll number then I will print all three"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 211.6,
+            "end": 213.6,
+            "text": " Now assume only name age is coming"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 213.6,
+            "end": 215.6,
+            "text": " Then the length of the arcs will be 2"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 215.6,
+            "end": 217.6,
+            "text": " So I will write if len of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 217.6,
+            "end": 219.6,
+            "text": " Equals to equals to 2"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 219.6,
+            "end": 221.6,
+            "text": " First what will it do if it is 3"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 221.6,
+            "end": 223.6,
+            "text": " Then it will print name age and roll number"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 223.6,
+            "end": 225.6,
+            "text": " So I will print it like this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 225.6,
+            "end": 227.6,
+            "text": " Then I will write else"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 227.6,
+            "end": 229.6,
+            "text": " In all other cases"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 229.6,
+            "end": 231.6,
+            "text": " It will print only name and age"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 231.6,
+            "end": 233.6,
+            "text": " That means I will take it from here to here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 233.6,
+            "end": 235.6,
+            "text": " And if I run it now"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 235.6,
+            "end": 237.6,
+            "text": " Then same to same line will be printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 237.6,
+            "end": 239.6,
+            "text": " But by chance if I remove 3, 4, 5, 5"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 239.6,
+            "end": 241.6,
+            "text": " Then what will happen"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 241.6,
+            "end": 243.6,
+            "text": " So you see it is only printing name of the student is Harry"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 243.6,
+            "end": 245.6,
+            "text": " And age is 22"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 245.6,
+            "end": 247.6,
+            "text": " So I will remove extra space here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 247.6,
+            "end": 249.6,
+            "text": " Already it takes a space"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 249.6,
+            "end": 251.6,
+            "text": " So we don't need spaces here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 251.6,
+            "end": 253.6,
+            "text": " So this was our arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 253.6,
+            "end": 255.6,
+            "text": " Which helps in passing variable number of argument in function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 255.6,
+            "end": 257.6,
+            "text": " I want to show you one more use of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 257.6,
+            "end": 259.6,
+            "text": " Assume I have a list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 259.6,
+            "end": 261.6,
+            "text": " Or tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 261.6,
+            "end": 263.6,
+            "text": " So I will write"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 263.6,
+            "end": 265.6,
+            "text": " LIS equals to"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 265.6,
+            "end": 267.6,
+            "text": " This list which has Harry and 22"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 267.6,
+            "end": 269.6,
+            "text": " And now what I want"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 269.6,
+            "end": 271.6,
+            "text": " In function 1 I want to pass both of these arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 271.6,
+            "end": 273.6,
+            "text": " So I can write here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 273.6,
+            "end": 275.6,
+            "text": " Star LIS"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 275.6,
+            "end": 277.6,
+            "text": " And as soon as I write star LIS"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 277.6,
+            "end": 279.6,
+            "text": " The contents of it will be passed in function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 279.6,
+            "end": 281.6,
+            "text": " I will run it and show you"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 281.6,
+            "end": 283.6,
+            "text": " Remove this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 283.6,
+            "end": 285.6,
+            "text": " It looks weird"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 285.6,
+            "end": 287.6,
+            "text": " I will run it again and you see"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 287.6,
+            "end": 289.6,
+            "text": " Name of the student is Harry and age is 22"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 289.6,
+            "end": 291.6,
+            "text": " If I add roll number in it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 291.6,
+            "end": 293.6,
+            "text": " And run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 293.6,
+            "end": 295.6,
+            "text": " Then it will say roll number is arcs 2"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 295.6,
+            "end": 297.6,
+            "text": " Why did it do this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 297.6,
+            "end": 299.6,
+            "text": " Because length of arcs was 3"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 299.6,
+            "end": 301.6,
+            "text": " Harry 22 and 8, 6, 7, 6, 5, 6"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 301.6,
+            "end": 303.6,
+            "text": " These three values"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 303.6,
+            "end": 305.6,
+            "text": " In function arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 305.6,
+            "end": 307.6,
+            "text": " I told you to print these three"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 307.6,
+            "end": 309.6,
+            "text": " Or print this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 309.6,
+            "end": 311.6,
+            "text": " If there were two then it would have shown only name and age"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 311.6,
+            "end": 313.6,
+            "text": " So this was the use of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 313.6,
+            "end": 315.6,
+            "text": " It is not necessary to use arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 315.6,
+            "end": 317.6,
+            "text": " If I use arcs joke instead of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 317.6,
+            "end": 319.6,
+            "text": " And replace everyone with arcs joke"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 319.6,
+            "end": 321.6,
+            "text": " Then also our program will run"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 321.6,
+            "end": 323.6,
+            "text": " I will run it and show you"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 323.6,
+            "end": 325.6,
+            "text": " Arcs joke, arcs joke, arcs joke"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 325.6,
+            "end": 327.6,
+            "text": " I will run it and show you"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 327.6,
+            "end": 329.6,
+            "text": " See"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 329.6,
+            "end": 331.6,
+            "text": " It is saying arcs is not there"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 331.6,
+            "end": 333.6,
+            "text": " See"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 333.6,
+            "end": 335.6,
+            "text": " It is saying arcs is not there"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 335.6,
+            "end": 337.6,
+            "text": " See"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 337.6,
+            "end": 339.6,
+            "text": " It is running perfectly"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 339.6,
+            "end": 341.6,
+            "text": " So arcs and quarks are not important"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 341.6,
+            "end": 343.6,
+            "text": " Only star and double star are important"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 343.6,
+            "end": 345.6,
+            "text": " This was our arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 345.6,
+            "end": 347.6,
+            "text": " Now I will tell you what is quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 347.6,
+            "end": 349.6,
+            "text": " Now suppose I am teaching a math class"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 349.6,
+            "end": 351.6,
+            "text": " And I have a lot of marks of students"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 351.6,
+            "end": 353.6,
+            "text": " So what I will do"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 353.6,
+            "end": 355.6,
+            "text": " I will make a function and write"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 355.6,
+            "end": 357.6,
+            "text": " Print marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 357.6,
+            "end": 359.6,
+            "text": " Suppose I am printing marks of students"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 359.6,
+            "end": 361.6,
+            "text": " I don't know how many students can be there"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 361.6,
+            "end": 363.6,
+            "text": " Because according to rules students join"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 363.6,
+            "end": 365.6,
+            "text": " And according to rules they run"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 365.6,
+            "end": 367.6,
+            "text": " It is little funny but let's assume"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 367.6,
+            "end": 369.6,
+            "text": " That students run and according to rules"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 369.6,
+            "end": 371.6,
+            "text": " If they like a teacher then they go to study"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 371.6,
+            "end": 373.6,
+            "text": " If they like someone else then they go to study"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 373.6,
+            "end": 375.6,
+            "text": " So I will say star star quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 375.6,
+            "end": 377.6,
+            "text": " Means quarks is taking this function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 377.6,
+            "end": 379.6,
+            "text": " Don't be afraid"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 379.6,
+            "end": 381.6,
+            "text": " I will explain you what is quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 381.6,
+            "end": 383.6,
+            "text": " Now suppose a lot of students"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 383.6,
+            "end": 385.6,
+            "text": " Are taking marks and names"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 385.6,
+            "end": 387.6,
+            "text": " So what do we do before that"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 387.6,
+            "end": 389.6,
+            "text": " Let's remove this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 389.6,
+            "end": 391.6,
+            "text": " Because I am not explaining arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 391.6,
+            "end": 393.6,
+            "text": " Or it is better to comment out"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 395.6,
+            "end": 397.6,
+            "text": " And here we write"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 397.6,
+            "end": 399.6,
+            "text": " Marklist is equal to"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 399.6,
+            "end": 401.6,
+            "text": " This is a dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 401.6,
+            "end": 403.6,
+            "text": " In this all the names are there"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 403.6,
+            "end": 405.6,
+            "text": " First is Harry"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 405.6,
+            "end": 407.6,
+            "text": " His marks are"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 407.6,
+            "end": 409.6,
+            "text": " 100 out of 100"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 409.6,
+            "end": 411.6,
+            "text": " If it is harry then"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 411.6,
+            "end": 413.6,
+            "text": " 100 will be there"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 413.6,
+            "end": 415.6,
+            "text": " After that is Rohan Das"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 417.6,
+            "end": 419.6,
+            "text": " So Rohan Das"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 419.6,
+            "end": 421.6,
+            "text": " Will get 97"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 421.6,
+            "end": 423.6,
+            "text": " So I am in my comments page"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 423.6,
+            "end": 425.6,
+            "text": " I will pick names of my subscribers"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 425.6,
+            "end": 427.6,
+            "text": " So that they can also enjoy watching"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 427.6,
+            "end": 429.6,
+            "text": " And I will give them good marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 429.6,
+            "end": 431.6,
+            "text": " Aman Bateja"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 431.6,
+            "end": 433.6,
+            "text": " His marks are 91"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 433.6,
+            "end": 435.6,
+            "text": " 91 is good marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 435.6,
+            "end": 437.6,
+            "text": " After this Deep Programmer"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 437.6,
+            "end": 439.6,
+            "text": " If Deep Programmer is focusing on programming"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 439.6,
+            "end": 441.6,
+            "text": " Then his marks will be less"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 441.6,
+            "end": 443.6,
+            "text": " So I will give you marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 443.6,
+            "end": 445.6,
+            "text": " 89 is also good"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 445.6,
+            "end": 447.6,
+            "text": " It is not bad"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 447.6,
+            "end": 449.6,
+            "text": " Let's reduce it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 449.6,
+            "end": 451.6,
+            "text": " After this Mani Verma"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 451.6,
+            "end": 453.6,
+            "text": " Let's give Mani Verma"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 453.6,
+            "end": 455.6,
+            "text": " Less marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 455.6,
+            "end": 457.6,
+            "text": " I am kidding"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 457.6,
+            "end": 459.6,
+            "text": " Don't feel bad"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 459.6,
+            "end": 461.6,
+            "text": " That's enough"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 461.6,
+            "end": 463.6,
+            "text": " Let's take Sanket"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 463.6,
+            "end": 465.6,
+            "text": " Let's take Rajan"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 465.6,
+            "end": 467.6,
+            "text": " So I have taken some names"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 467.6,
+            "end": 469.6,
+            "text": " And I have taken their marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 469.6,
+            "end": 471.6,
+            "text": " Now I will call my function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 471.6,
+            "end": 473.6,
+            "text": " Print marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 473.6,
+            "end": 475.6,
+            "text": " And print marks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 475.6,
+            "end": 477.6,
+            "text": " By default"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 477.6,
+            "end": 479.6,
+            "text": " We will see"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 479.6,
+            "end": 481.6,
+            "text": " I will see star star mark list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 481.6,
+            "end": 483.6,
+            "text": " It is like arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 483.6,
+            "end": 485.6,
+            "text": " But it has key value pair"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 485.6,
+            "end": 487.6,
+            "text": " The difference between arcs and quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 487.6,
+            "end": 489.6,
+            "text": " Is that in arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 489.6,
+            "end": 491.6,
+            "text": " Only one argument is passed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 491.6,
+            "end": 493.6,
+            "text": " And in quarks it is two"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 493.6,
+            "end": 495.6,
+            "text": " So if I write here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 495.6,
+            "end": 497.6,
+            "text": " For key value"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 497.6,
+            "end": 499.6,
+            "text": " In"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 499.6,
+            "end": 501.6,
+            "text": " Quarks dot items"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 501.6,
+            "end": 503.6,
+            "text": " Items"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 503.6,
+            "end": 505.6,
+            "text": " Print key comma value"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 505.6,
+            "end": 507.6,
+            "text": " After this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 507.6,
+            "end": 509.6,
+            "text": " We will print type"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 509.6,
+            "end": 511.6,
+            "text": " Quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 511.6,
+            "end": 513.6,
+            "text": " And run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 513.6,
+            "end": 515.6,
+            "text": " I have not done type print"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 515.6,
+            "end": 517.6,
+            "text": " I have repeated the previous mistake"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 517.6,
+            "end": 519.6,
+            "text": " Next time I will be punished"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 519.6,
+            "end": 521.6,
+            "text": " Let's run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 521.6,
+            "end": 523.6,
+            "text": " And you can see"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 523.6,
+            "end": 525.6,
+            "text": " Type is its dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 525.6,
+            "end": 527.6,
+            "text": " There is no loop of tuple and list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 527.6,
+            "end": 529.6,
+            "text": " Type is its dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 529.6,
+            "end": 531.6,
+            "text": " Let me explain"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 531.6,
+            "end": 533.6,
+            "text": " One more thing"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 533.6,
+            "end": 535.6,
+            "text": " What happened"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 535.6,
+            "end": 537.6,
+            "text": " Quarks dot items"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 537.6,
+            "end": 539.6,
+            "text": " Is function on dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 539.6,
+            "end": 541.6,
+            "text": " If we run it on dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 541.6,
+            "end": 543.6,
+            "text": " Then it has two key value pairs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 543.6,
+            "end": 545.6,
+            "text": " So what is happening"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 545.6,
+            "end": 547.6,
+            "text": " I have taken both key value pair"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 547.6,
+            "end": 549.6,
+            "text": " And I have printed key and value"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 549.6,
+            "end": 551.6,
+            "text": " So what is happening with quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 551.6,
+            "end": 553.6,
+            "text": " I have sent this mark list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 553.6,
+            "end": 555.6,
+            "text": " Now let's say"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 555.6,
+            "end": 557.6,
+            "text": " Gaming with honey"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 557.6,
+            "end": 559.6,
+            "text": " So let's give less marks to gaming with honey"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 559.6,
+            "end": 561.6,
+            "text": " Because it does gaming"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 561.6,
+            "end": 563.6,
+            "text": " So we give 76 marks to gaming with honey"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 563.6,
+            "end": 565.6,
+            "text": " So if I run it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 565.6,
+            "end": 567.6,
+            "text": " You can see"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 567.6,
+            "end": 569.6,
+            "text": " Gaming with honey is also printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 569.6,
+            "end": 571.6,
+            "text": " Its marks are also printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 571.6,
+            "end": 573.6,
+            "text": " So all marks are printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 573.6,
+            "end": 575.6,
+            "text": " I did not have to change arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 575.6,
+            "end": 577.6,
+            "text": " If I had taken 10 kids as arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 577.6,
+            "end": 579.6,
+            "text": " Then I would have to change my function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 579.6,
+            "end": 581.6,
+            "text": " And the value of students"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 581.6,
+            "end": 583.6,
+            "text": " Should have been changed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 583.6,
+            "end": 585.6,
+            "text": " And my function would have been so big"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 585.6,
+            "end": 587.6,
+            "text": " How big would it have been"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 587.6,
+            "end": 589.6,
+            "text": " How much I would have taken kids name"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 589.6,
+            "end": 591.6,
+            "text": " In my function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 591.6,
+            "end": 593.6,
+            "text": " So we use quarks and arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 593.6,
+            "end": 595.6,
+            "text": " If there is one value then we use arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 595.6,
+            "end": 597.6,
+            "text": " And if there is key value pair then we use quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 597.6,
+            "end": 599.6,
+            "text": " Arcs and quarks names are not important"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 599.6,
+            "end": 601.6,
+            "text": " We can write arcs joke"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 601.6,
+            "end": 603.6,
+            "text": " Quarks joke"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 603.6,
+            "end": 605.6,
+            "text": " Quarks underscore silence"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 605.6,
+            "end": 607.6,
+            "text": " It will not make any difference"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 607.6,
+            "end": 609.6,
+            "text": " You just have to keep in mind"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 609.6,
+            "end": 611.6,
+            "text": " If you have written quarks underscore silence"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 611.6,
+            "end": 613.6,
+            "text": " Then here and here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 613.6,
+            "end": 615.6,
+            "text": " Where quarks is being used"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 615.6,
+            "end": 617.6,
+            "text": " You can also write quarks underscore silence"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 617.6,
+            "end": 619.6,
+            "text": " The biggest question after this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 619.6,
+            "end": 621.6,
+            "text": " If I have to pass"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 621.6,
+            "end": 623.6,
+            "text": " Normal, arcs and quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 623.6,
+            "end": 625.6,
+            "text": " In my function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 625.6,
+            "end": 627.6,
+            "text": " Then what will I do"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 627.6,
+            "end": 629.6,
+            "text": " I will make a function named master"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 629.6,
+            "end": 631.6,
+            "text": " And what will it do"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 631.6,
+            "end": 633.6,
+            "text": " It will take normal argument"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 633.6,
+            "end": 635.6,
+            "text": " It will take arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 635.6,
+            "end": 637.6,
+            "text": " And it will take quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 637.6,
+            "end": 639.6,
+            "text": " And it will print normal first"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 639.6,
+            "end": 641.6,
+            "text": " After that it will print"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 641.6,
+            "end": 643.6,
+            "text": " Arcs will be"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 643.6,
+            "end": 645.6,
+            "text": " For i in arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 645.6,
+            "end": 647.6,
+            "text": " Print i"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 647.6,
+            "end": 649.6,
+            "text": " And then it will print quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 649.6,
+            "end": 651.6,
+            "text": " To print quarks I will copy from here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 651.6,
+            "end": 653.6,
+            "text": " For key value in quarks.items"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 653.6,
+            "end": 655.6,
+            "text": " Print key value"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 655.6,
+            "end": 657.6,
+            "text": " Now we run this master function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 657.6,
+            "end": 659.6,
+            "text": " First of all we will give a normal argument"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 659.6,
+            "end": 661.6,
+            "text": " I will comment it here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 661.6,
+            "end": 663.6,
+            "text": " I need a list here so that I can pass arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 663.6,
+            "end": 665.6,
+            "text": " What will I do here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 665.6,
+            "end": 667.6,
+            "text": " I will print master function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 667.6,
+            "end": 669.6,
+            "text": " I will write master here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 669.6,
+            "end": 671.6,
+            "text": " After that I will pass a normal argument"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 671.6,
+            "end": 673.6,
+            "text": " I will give a string"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 673.6,
+            "end": 675.6,
+            "text": " Normal arg"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 675.6,
+            "end": 677.6,
+            "text": " After that I will do arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 677.6,
+            "end": 679.6,
+            "text": " I will write star lis"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 679.6,
+            "end": 681.6,
+            "text": " And then quarks star star"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 681.6,
+            "end": 683.6,
+            "text": " Marklist"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 683.6,
+            "end": 685.6,
+            "text": " I am doing this to prove"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 685.6,
+            "end": 687.6,
+            "text": " If we pass normal argument, arcs and quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 687.6,
+            "end": 689.6,
+            "text": " In the same function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 689.6,
+            "end": 691.6,
+            "text": " Then in the same order they are parsed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 691.6,
+            "end": 693.6,
+            "text": " First normal argument then arcs then quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 693.6,
+            "end": 695.6,
+            "text": " Now if I run this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 695.6,
+            "end": 697.6,
+            "text": " First my normal argument is printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 697.6,
+            "end": 699.6,
+            "text": " After that my harry 22"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 699.6,
+            "end": 701.6,
+            "text": " And this is printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 701.6,
+            "end": 703.6,
+            "text": " These three are printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 703.6,
+            "end": 705.6,
+            "text": " And after that my key value pair of dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 705.6,
+            "end": 707.6,
+            "text": " Is printed"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 707.6,
+            "end": 709.6,
+            "text": " After this none is printed because I have printed it"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 709.6,
+            "end": 711.6,
+            "text": " This none is returning"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 711.6,
+            "end": 713.6,
+            "text": " I didn't want to print it, I just wanted to run the function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 713.6,
+            "end": 715.6,
+            "text": " Now I will run it, you will see none will come"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 715.6,
+            "end": 717.6,
+            "text": " So I hope you will understand"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 717.6,
+            "end": 719.6,
+            "text": " Arcs quarks and"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 719.6,
+            "end": 721.6,
+            "text": " That function in which we use normal arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 721.6,
+            "end": 723.6,
+            "text": " Arcs quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 723.6,
+            "end": 725.6,
+            "text": " I will give you one more quick recap"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 725.6,
+            "end": 727.6,
+            "text": " I will give you what I told"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 727.6,
+            "end": 729.6,
+            "text": " First we saw what arcs is"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 729.6,
+            "end": 731.6,
+            "text": " We learned that the name of arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 731.6,
+            "end": 733.6,
+            "text": " Is not necessary to keep arcs, we can keep it as arcs joke"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 733.6,
+            "end": 735.6,
+            "text": " And we saw"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 735.6,
+            "end": 737.6,
+            "text": " How we can use variable number of arguments"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 737.6,
+            "end": 739.6,
+            "text": " Like if we have a list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 739.6,
+            "end": 741.6,
+            "text": " We have to pass it as it is"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 741.6,
+            "end": 743.6,
+            "text": " As argument, the content of the list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 743.6,
+            "end": 745.6,
+            "text": " If we want to pass it as a function argument"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 745.6,
+            "end": 747.6,
+            "text": " Then we can use arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 747.6,
+            "end": 749.6,
+            "text": " And we can"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 749.6,
+            "end": 751.6,
+            "text": " Pass that list by putting star"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 751.6,
+            "end": 753.6,
+            "text": " Which we have done here"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 753.6,
+            "end": 755.6,
+            "text": " As soon as we do this"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 755.6,
+            "end": 757.6,
+            "text": " The list items"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 757.6,
+            "end": 759.6,
+            "text": " Pass as arguments in function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 759.6,
+            "end": 761.6,
+            "text": " And then we can normally access that list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 761.6,
+            "end": 763.6,
+            "text": " In this case we accessed arcs joke"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 763.6,
+            "end": 765.6,
+            "text": " This is not a list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 765.6,
+            "end": 767.6,
+            "text": " This is a tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 767.6,
+            "end": 769.6,
+            "text": " If we see intuitively"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 769.6,
+            "end": 771.6,
+            "text": " We think it is a list but actually it is a tuple"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 771.6,
+            "end": 773.6,
+            "text": " We saw this by printing the type"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 773.6,
+            "end": 775.6,
+            "text": " After this we saw in quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 775.6,
+            "end": 777.6,
+            "text": " And we saw that the way arcs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 777.6,
+            "end": 779.6,
+            "text": " Pass the value of list"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 779.6,
+            "end": 781.6,
+            "text": " Quarks passes the value of dictionary"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 781.6,
+            "end": 783.6,
+            "text": " And keeps the key value pairs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 783.6,
+            "end": 785.6,
+            "text": " Intact and we can"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 785.6,
+            "end": 787.6,
+            "text": " Print those key value pairs"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 787.6,
+            "end": 789.6,
+            "text": " After this we made a master function"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 789.6,
+            "end": 791.6,
+            "text": " To prove that if we give all three"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 791.6,
+            "end": 793.6,
+            "text": " At the same time then normal argument"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 793.6,
+            "end": 795.6,
+            "text": " Arcs and quarks are"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 795.6,
+            "end": 797.6,
+            "text": " Passed in this order"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 797.6,
+            "end": 799.6,
+            "text": " First we have to pass normal argument"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 799.6,
+            "end": 801.6,
+            "text": " Then arcs and then quarks"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 801.6,
+            "end": 803.6,
+            "text": " If you still have any doubt"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 803.6,
+            "end": 805.6,
+            "text": " I will suggest you to watch this video"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 805.6,
+            "end": 807.6,
+            "text": " One or two times more because this is a little advanced topic"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 807.6,
+            "end": 809.6,
+            "text": " So you can have some problem"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 809.6,
+            "end": 811.6,
+            "text": " But once you know"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 811.6,
+            "end": 813.6,
+            "text": " All these fundamentals of python"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 813.6,
+            "end": 815.6,
+            "text": " You become very good in programming"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 815.6,
+            "end": 817.6,
+            "text": " You become very efficient in writing code in python"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 817.6,
+            "end": 819.6,
+            "text": " I hope you liked this video"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 819.6,
+            "end": 821.6,
+            "text": " If you liked this video"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 821.6,
+            "end": 823.6,
+            "text": " Then subscribe to this channel"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 823.6,
+            "end": 825.6,
+            "text": " If you have subscribed then click on bell icon"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 825.6,
+            "end": 827.6,
+            "text": " And turn on the notifications"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 827.6,
+            "end": 829.6,
+            "text": " I will keep putting more videos like this on this channel"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 829.6,
+            "end": 831.6,
+            "text": " If you have any friend who is interested in programming"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 831.6,
+            "end": 833.6,
+            "text": " Then you can upload this video on your facebook timeline"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 833.6,
+            "end": 835.6,
+            "text": " With this I will get"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 835.6,
+            "end": 837.6,
+            "text": " Motivation to cover more advanced topics"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 837.6,
+            "end": 839.6,
+            "text": " Thank you so much for watching this video"
+        },
+        {
+            "number": "1",
+            "title": "\uff0aargs and \uff0a\uff0akwargs in python explained",
+            "start": 839.6,
+            "end": 841.6,
+            "text": " And I will see you next time"
+        }
+    ],
+    "text": " Guys in today's video I will tell you what is ARCs and Quarks So I have made a project named Intermediate Python I will right click on it and make a new file I will name it tu2.py And as you can see my tu2 is open Now I will tell you about ARCs and Quarks So what I do is I write here **ARCs** So we have heard a lot about ARCs and Quarks But do you know that the name of ARCs and Quarks is not important So instead of ARCs and Quarks you can write **STARVARS** and **QUARS** Only **STAR** and **DOUBLESTAR** is important So whether you call it ARCs and Quarks Tutorial or **VARS** and **DOUBLESTAR** Quarks Tutorial The same thing is going to happen only **STAR** matters Now what happens is let's come inside it Assume I make a function I name it function1 Assume it is taking the parameter name, age, age, roll number And what it is doing after naming age and roll number It is printing It is saying that the name of the student is name and age is age And then I write and roll number is roll number Now what I do is I add a space here I have not added a space here If I run it then obviously nothing will happen Because I have not called the function yet So what we do now is as a next step I zoom out a little And I come down here and call the function So as I told you it is a good practice to make a main function And it would be good if we make a main function But now I am ignoring all those things I am simply demonstrating ARCs and Quarks So I am not making any main function here I am not writing if name equals to equals to main What I will do here is I will simply call it I will call it Harry 22 and 3455 Now if I run it then you can see The name of the student is Harry and age is 22 and roll number is 3455 This is printed on my app Now suppose for some reason I have Sometimes it is name, age and roll number And sometimes it is just name and age Then what I will do Then I can take these three parameters as per the variable number of arguments That means I can write here star arcs And as soon as I write star arcs I will be able to access name, age and roll number From arcs 0, arcs 1 and arcs 2 I will show you If I replace this program with this And then run it Then you can see I am getting the same output Now why did this happen? What is happening is star arcs is a way to take the variable number of arguments And it is storing it in arcs That means it is storing Harry 22 and 3455 in arcs And after that we are accessing arcs as a list If I write here type of arcs And run it I will have to print type of arcs Let's run it You can see class tuple That means it is not a list but a tuple And after that we can access that tuple It is making tuple so that I can not change its values So this is a data type that Python has chosen Tuple for star arcs So it looks like a list but it is not a list It is a tuple So if anyone asks you What is type? Type of arcs is tuple Let's remove this And talk about the topic So what happens in arcs is that it is stored like a list All the function arguments So if I am getting only name and age Then I will print name and age And if I am getting name age and roll number then I will print all three Now assume only name age is coming Then the length of the arcs will be 2 So I will write if len of arcs Equals to equals to 2 First what will it do if it is 3 Then it will print name age and roll number So I will print it like this Then I will write else In all other cases It will print only name and age That means I will take it from here to here And if I run it now Then same to same line will be printed But by chance if I remove 3, 4, 5, 5 Then what will happen So you see it is only printing name of the student is Harry And age is 22 So I will remove extra space here Already it takes a space So we don't need spaces here So this was our arcs Which helps in passing variable number of argument in function I want to show you one more use of arcs Assume I have a list Or tuple So I will write LIS equals to This list which has Harry and 22 And now what I want In function 1 I want to pass both of these arguments So I can write here Star LIS And as soon as I write star LIS The contents of it will be passed in function I will run it and show you Remove this It looks weird I will run it again and you see Name of the student is Harry and age is 22 If I add roll number in it And run it Then it will say roll number is arcs 2 Why did it do this Because length of arcs was 3 Harry 22 and 8, 6, 7, 6, 5, 6 These three values In function arguments I told you to print these three Or print this If there were two then it would have shown only name and age So this was the use of arcs It is not necessary to use arcs If I use arcs joke instead of arcs And replace everyone with arcs joke Then also our program will run I will run it and show you Arcs joke, arcs joke, arcs joke I will run it and show you See It is saying arcs is not there See It is saying arcs is not there See It is running perfectly So arcs and quarks are not important Only star and double star are important This was our arcs Now I will tell you what is quarks Now suppose I am teaching a math class And I have a lot of marks of students So what I will do I will make a function and write Print marks Suppose I am printing marks of students I don't know how many students can be there Because according to rules students join And according to rules they run It is little funny but let's assume That students run and according to rules If they like a teacher then they go to study If they like someone else then they go to study So I will say star star quarks Means quarks is taking this function Don't be afraid I will explain you what is quarks Now suppose a lot of students Are taking marks and names So what do we do before that Let's remove this Because I am not explaining arcs Or it is better to comment out And here we write Marklist is equal to This is a dictionary In this all the names are there First is Harry His marks are 100 out of 100 If it is harry then 100 will be there After that is Rohan Das So Rohan Das Will get 97 So I am in my comments page I will pick names of my subscribers So that they can also enjoy watching And I will give them good marks Aman Bateja His marks are 91 91 is good marks After this Deep Programmer If Deep Programmer is focusing on programming Then his marks will be less So I will give you marks 89 is also good It is not bad Let's reduce it After this Mani Verma Let's give Mani Verma Less marks I am kidding Don't feel bad That's enough Let's take Sanket Let's take Rajan So I have taken some names And I have taken their marks Now I will call my function Print marks And print marks By default We will see I will see star star mark list It is like arcs But it has key value pair The difference between arcs and quarks Is that in arcs Only one argument is passed And in quarks it is two So if I write here For key value In Quarks dot items Items Print key comma value After this We will print type Quarks And run it I have not done type print I have repeated the previous mistake Next time I will be punished Let's run it And you can see Type is its dictionary There is no loop of tuple and list Type is its dictionary Let me explain One more thing What happened Quarks dot items Is function on dictionary If we run it on dictionary Then it has two key value pairs So what is happening I have taken both key value pair And I have printed key and value So what is happening with quarks I have sent this mark list Now let's say Gaming with honey So let's give less marks to gaming with honey Because it does gaming So we give 76 marks to gaming with honey So if I run it You can see Gaming with honey is also printed Its marks are also printed So all marks are printed I did not have to change arguments If I had taken 10 kids as arguments Then I would have to change my function And the value of students Should have been changed And my function would have been so big How big would it have been How much I would have taken kids name In my function So we use quarks and arcs If there is one value then we use arcs And if there is key value pair then we use quarks Arcs and quarks names are not important We can write arcs joke Quarks joke Quarks underscore silence It will not make any difference You just have to keep in mind If you have written quarks underscore silence Then here and here Where quarks is being used You can also write quarks underscore silence The biggest question after this If I have to pass Normal, arcs and quarks In my function Then what will I do I will make a function named master And what will it do It will take normal argument It will take arcs And it will take quarks And it will print normal first After that it will print Arcs will be For i in arcs Print i And then it will print quarks To print quarks I will copy from here For key value in quarks.items Print key value Now we run this master function First of all we will give a normal argument I will comment it here I need a list here so that I can pass arcs What will I do here I will print master function I will write master here After that I will pass a normal argument I will give a string Normal arg After that I will do arcs I will write star lis And then quarks star star Marklist I am doing this to prove If we pass normal argument, arcs and quarks In the same function Then in the same order they are parsed First normal argument then arcs then quarks Now if I run this First my normal argument is printed After that my harry 22 And this is printed These three are printed And after that my key value pair of dictionary Is printed After this none is printed because I have printed it This none is returning I didn't want to print it, I just wanted to run the function Now I will run it, you will see none will come So I hope you will understand Arcs quarks and That function in which we use normal arguments Arcs quarks I will give you one more quick recap I will give you what I told First we saw what arcs is We learned that the name of arcs Is not necessary to keep arcs, we can keep it as arcs joke And we saw How we can use variable number of arguments Like if we have a list We have to pass it as it is As argument, the content of the list If we want to pass it as a function argument Then we can use arcs And we can Pass that list by putting star Which we have done here As soon as we do this The list items Pass as arguments in function And then we can normally access that list In this case we accessed arcs joke This is not a list This is a tuple If we see intuitively We think it is a list but actually it is a tuple We saw this by printing the type After this we saw in quarks And we saw that the way arcs Pass the value of list Quarks passes the value of dictionary And keeps the key value pairs Intact and we can Print those key value pairs After this we made a master function To prove that if we give all three At the same time then normal argument Arcs and quarks are Passed in this order First we have to pass normal argument Then arcs and then quarks If you still have any doubt I will suggest you to watch this video One or two times more because this is a little advanced topic So you can have some problem But once you know All these fundamentals of python You become very good in programming You become very efficient in writing code in python I hope you liked this video If you liked this video Then subscribe to this channel If you have subscribed then click on bell icon And turn on the notifications I will keep putting more videos like this on this channel If you have any friend who is interested in programming Then you can upload this video on your facebook timeline With this I will get Motivation to cover more advanced topics Thank you so much for watching this video And I will see you next time"
+}
